@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leader Gym</string>
+    <string name="gym_tagline">Train Strong • Stay Fit</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_phone">Phone (8 digits)</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="hint_trainer">Trainer (optional)</string>
+    <string name="hint_months">Months</string>
+    <string name="hint_discount">Discount %</string>
+    <string name="hint_paid">Amount paid (OMR)</string>
+    <string name="hint_start_date">Start date (tap to pick)</string>
+</resources>

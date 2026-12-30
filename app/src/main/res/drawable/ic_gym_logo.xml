@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vector dumbbell logo drawn with simple rectangle paths -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- bar -->
+    <path android:fillColor="#FFB703" android:pathData="M18,44 h60 v8 h-60 z" />
+    <!-- left plates -->
+    <path android:fillColor="#FFFFFF" android:pathData="M12,36 h8 v24 h-8 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M22,28 h8 v40 h-8 z" />
+    <!-- right plates -->
+    <path android:fillColor="#FFFFFF" android:pathData="M66,28 h8 v40 h-8 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,36 h8 v24 h-8 z" />
+</vector>

@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+app/build/
+google-services.json
+app/google-services.json
+captures/
+.externalNativeBuild/
+.cxx/
+__pycache__/
+*.log
+*.apk
+
+# Report generator, test automation, screenshots and submitted documents
+# are kept locally and submitted separately from the source repository.
+/report/
+*.docx
+*.pdf

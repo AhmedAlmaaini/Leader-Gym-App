@@ -1,0 +1,22 @@
+{
+  "_comment": "Replace this file with the real google-services.json downloaded from your Firebase project (Project settings > Your apps > Android app com.ahmedalmaini.leadergym). Save it as app/google-services.json. It is git-ignored on purpose.",
+  "project_info": {
+    "project_number": "REPLACE_WITH_PROJECT_NUMBER",
+    "project_id": "fitzone-gym-REPLACE_ME",
+    "storage_bucket": "fitzone-gym-REPLACE_ME.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:REPLACE_ME",
+        "android_client_info": {
+          "package_name": "com.ahmedalmaini.leadergym"
+        }
+      },
+      "api_key": [
+        { "current_key": "REPLACE_WITH_API_KEY" }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}
