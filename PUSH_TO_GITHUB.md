@@ -5,17 +5,17 @@ folder. You only need to create the empty GitHub repository and push.
 
 ## 1. Create the repository on GitHub
 1. Sign in to https://github.com/AhmedAlmaaini
-2. **+ → New repository** → name: `FitZone-Gym-App`
+2. **+ → New repository** → name: `"Leader-Gym-App"`
 3. Leave README / .gitignore / license **unchecked** (this repo already has
    files and history), visibility: **Public**.
 4. Create repository.
 
 ## 2. Push from this folder (PowerShell)
 ```powershell
-cd "C:\Users\alma8\OneDrive\المستندات\Default Project\FitZone-Gym-App"
+cd "C:\Users\alma8\OneDrive\المستندات\Default Project\Leader-Gym-App"
 git config user.name "Ahmed Talal AL-Maaini"
 git config user.email "YOUR_GITHUB_ACCOUNT_EMAIL"
-git remote add origin https://github.com/AhmedAlmaaini/FitZone-Gym-App.git
+git remote add origin https://github.com/AhmedAlmaaini/Leader-Gym-App.git
 git branch -M main
 git push -u origin main
 ```
@@ -32,4 +32,4 @@ Send them the repository link.
 ## 4. Evidence for the report (Version Control section)
 - Repository front page screenshot (files/commits tab)
 - `git log --oneline` output (commit history)
-- Report link: https://github.com/AhmedAlmaaini/FitZone-Gym-App
+- Report link: https://github.com/AhmedAlmaaini/Leader-Gym-App
